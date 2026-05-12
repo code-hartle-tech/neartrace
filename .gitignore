@@ -1,0 +1,30 @@
+# Per-platform build outputs
+apps/*/build/
+apps/*/dist/
+apps/*/.gradle/
+apps/*/node_modules/
+apps/*/Pods/
+apps/*/DerivedData/
+
+# Dependency caches
+**/node_modules/
+**/.gradle/
+**/__pycache__/
+**/*.pyc
+**/target/
+
+# Local config
+**/local.properties
+**/.env
+**/.env.local
+
+# OS noise
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
